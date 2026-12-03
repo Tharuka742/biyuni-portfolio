@@ -1,0 +1,111 @@
+import type { Project, ProjectCategory } from '../types/portfolio'
+
+const repository = 'https://github.com/Tharuka742'
+
+export const projectCategories: ProjectCategory[] = [
+  'Full-Stack Development',
+  'Web Applications',
+  'Mobile Applications',
+  'Management Systems',
+  'UI/UX Design',
+]
+
+export const projects: Project[] = [
+  {
+    slug: 'cinna-ceylon-management-system',
+    name: 'Cinna Ceylon Management System',
+    category: 'Full-Stack Development',
+    categories: ['Web Applications', 'Management Systems'],
+    description: 'A full-stack system for value-added cinnamon operations, with inventory workflows, supplier records, and order management.',
+    problem: 'Managing cinnamon products involves coordinating supply records, inventory, and customer orders.',
+    solution: 'The project brings those workflows into a single web application with role-aware access.',
+    features: ['Product and raw-material records', 'Supplier and supply record management', 'Shopping cart and order workflows', 'Delivery and vehicle records'],
+    stack: ['React', 'Node.js', 'Express.js', 'MongoDB'],
+    architecture: [
+      { name: 'React frontend', description: 'Web interface for the catalog and operational workflows.' },
+      { name: 'Express API', description: 'Route modules for products, supplies, orders, and related operations.' },
+      { name: 'MongoDB', description: 'Persistence layer for management and commerce records.' },
+    ],
+    repository: `${repository}/cinna-ceylon-management-system`,
+    language: 'JavaScript',
+    images: [],
+    visual: 'cinnamon',
+    featured: true,
+  },
+  {
+    slug: 'habitmind-wellness-app',
+    name: 'HabitMind Wellness App',
+    category: 'Mobile Applications',
+    description: 'An Android app for tracking routines, logging moods, and staying on top of hydration.',
+    problem: 'Users need a convenient way to keep track of several everyday wellness routines.',
+    solution: 'HabitMind combines daily habits, mood entries, and hydration reminders in a local-first Android app.',
+    features: ['Daily habit tracking', 'Mood journal and trend charts', 'Configurable hydration reminders', 'Home screen widget and PIN entry'],
+    stack: ['Kotlin', 'Android Studio', 'WorkManager', 'SharedPreferences'],
+    architecture: [
+      { name: 'Android UI', description: 'Activities and fragments connected through Jetpack Navigation.' },
+      { name: 'On-device storage', description: 'SharedPreferences and Gson store habits, moods, and settings locally.' },
+      { name: 'Background tasks', description: 'WorkManager schedules hydration reminders.' },
+    ],
+    process: 'The repository documents the main user flow from onboarding and PIN setup to routine tracking and configuring the home screen widget.',
+    repository: `${repository}/HabitMind_Wellness_App`,
+    language: 'Kotlin',
+    images: [],
+    visual: 'habit',
+  },
+  {
+    slug: 'smartstock',
+    name: 'SmartStock',
+    category: 'Management Systems',
+    categories: ['Web Applications'],
+    description: 'A centralized dashboard for managing stock, product categories, suppliers, customers, and purchases.',
+    problem: 'Inventory administrators need a shared view of products, suppliers, and stock movements.',
+    solution: 'SmartStock groups inventory records and purchasing operations in a web dashboard.',
+    features: ['Product and category management', 'Supplier and customer records', 'Purchase, outgoing, and return records', 'Stock alerts'],
+    stack: ['Java', 'Java Servlets', 'JSP'],
+    architecture: [
+      { name: 'Web views', description: 'Dashboard and management views in the web application.' },
+      { name: 'Java Servlets', description: 'Handlers for inventory and administrative requests.' },
+      { name: 'Services and DAO', description: 'Domain services and a dashboard data-access component.' },
+    ],
+    repository: `${repository}/SmartStock-`,
+    language: 'Java',
+    images: [],
+    visual: 'stock',
+  },
+  {
+    slug: 'task-manager-agent',
+    name: 'Task Manager Agent',
+    category: 'Web Applications',
+    description: 'A PHP and MySQL web app for authenticated agents to manage tasks and track their status.',
+    problem: 'Agents need a dedicated place to keep task records and see their current status.',
+    solution: 'A signed-in dashboard organizes task management and status tracking.',
+    features: ['Agent sign-in', 'Task dashboard', 'Task status tracking'],
+    stack: ['PHP', 'MySQL', 'HTML5', 'CSS3', 'JavaScript'],
+    architecture: [
+      { name: 'Web interface', description: 'HTML, CSS, and JavaScript for the dashboard.' },
+      { name: 'PHP application', description: 'Separate areas for authentication, the dashboard, and tasks.' },
+      { name: 'MySQL', description: 'Relational persistence for application records.' },
+    ],
+    process: 'The README records the initial folder and schema setup, followed by login and task features.',
+    repository: `${repository}/Task_Manager_Agent`,
+    language: 'PHP',
+    images: [],
+    visual: 'task',
+  },
+  {
+    slug: 'zerowaste',
+    name: 'ZeroWaste',
+    category: 'UI/UX Design',
+    description: 'A food management design concept focused on tracking expiry dates to help reduce food waste.',
+    problem: 'Food can go unused when expiry dates are hard to keep track of.',
+    solution: 'The design explores tracking expiry dates in a food management app.',
+    features: ['Expiry-date tracking concept'],
+    stack: [],
+    images: [],
+    visual: 'waste',
+    // The public GitHub profile describes the concept. Add a verified repository or design link before publishing.
+    draft: true,
+  },
+]
+
+export const visibleProjects = projects.filter((project) => import.meta.env.DEV || !project.draft)
