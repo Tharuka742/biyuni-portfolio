@@ -3,14 +3,12 @@ import { Link } from 'react-router'
 import { profile } from '../../data/profile'
 import { footerNavigation } from '../../utils/navigation'
 import { ExternalLink } from '../common/ExternalLink'
-import { Brand } from './Brand'
 
 export function Footer() {
   return (
     <footer className="site-footer">
       <div className="shell">
         <div className="footer-main">
-          <Brand />
           <nav className="footer-links" aria-label="Footer navigation">
             {footerNavigation.map(({ id, label }) => <Link key={id} to={`/#${id}`}>{label}</Link>)}
           </nav>
@@ -26,7 +24,6 @@ export function Footer() {
         </div>
         <div className="footer-bottom">
           <p>© {new Date().getFullYear()} {profile.name}</p>
-          <p>Designed and developed with React and TypeScript.</p>
         </div>
       </div>
     </footer>

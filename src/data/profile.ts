@@ -2,7 +2,6 @@ import type { EducationEntry, ResearchEntry } from '../types/portfolio'
 
 interface Profile {
   name: string
-  monogram: string
   githubHandle: string
   github: string
   facebook?: string
@@ -30,7 +29,6 @@ interface Profile {
 
 export const profile: Profile = {
   name: 'Biyuni Tharuka',
-  monogram: 'BT',
   githubHandle: 'Tharuka742',
   github: 'https://github.com/Tharuka742',
   facebook: 'https://www.facebook.com/share/1Fzj3xxsfA/',
