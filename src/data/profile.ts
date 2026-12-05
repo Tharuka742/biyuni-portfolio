@@ -19,6 +19,7 @@ interface Profile {
   }
   contactIntro: string
   intro: string
+  footerIntro: string
   bio: string
   academicBackground: string
   focus: string
@@ -46,6 +47,7 @@ export const profile: Profile = {
   },
   contactIntro: 'I’m open to talking about software engineering opportunities, open-source collaboration, and development projects.',
   intro: 'I build full-stack web applications and Android experiences, from the data and workflows underneath to the interfaces people use.',
+  footerIntro: 'I build full-stack web applications and Android apps.',
   bio: 'I’m an undergraduate at SLIIT with an interest in how backend systems and interfaces work together. My projects span web management systems, Android development, and interface design.',
   academicBackground: 'Undergraduate studies at SLIIT, including coursework in mobile application development and application frameworks.',
   focus: 'I’m currently exploring how to structure and scale full-stack MERN applications.',
