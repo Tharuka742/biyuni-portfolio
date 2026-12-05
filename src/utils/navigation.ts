@@ -13,7 +13,7 @@ export const primaryNavigation = [
 ]
 
 export const footerNavigation = [
-  ...primaryNavigation.slice(1, -1),
+  ...primaryNavigation.slice(0, -1),
   { id: 'github', label: 'GitHub activity' },
   ...(certifications.length ? [{ id: 'certifications', label: 'Certifications' }] : []),
   ...(research.length ? [{ id: 'research', label: 'Research' }] : []),

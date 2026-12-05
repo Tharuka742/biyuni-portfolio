@@ -29,7 +29,7 @@ async function mockGitHub(page: Page, options: { empty?: boolean; rateLimited?: 
 test('navigates the hero, filters projects and opens the linked case studies', async ({ page }, testInfo) => {
   await mockGitHub(page)
   await page.goto('/')
-  await expect(page.getByRole('heading', { name: 'Biyuni Tharuka', exact: true })).toBeVisible()
+  await expect(page.getByRole('heading', { name: 'Biyuni Tharuka', exact: true, level: 1 })).toBeVisible()
   const portrait = page.getByRole('img', { name: 'Portrait of Biyuni Tharuka' })
   await expect(portrait).toBeVisible()
   await expect.poll(() => portrait.evaluate((img) => (img as HTMLImageElement).naturalWidth)).toBeGreaterThan(0)
