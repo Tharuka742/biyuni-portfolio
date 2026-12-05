@@ -1,17 +1,12 @@
 import { useEffect, useState } from 'react'
 import { AnimatePresence, useReducedMotion } from 'motion/react'
 import * as m from 'motion/react-m'
-import { ChevronDown, Download, Facebook, FolderGit2, Github, Linkedin, Pause, Play } from 'lucide-react'
+import { ChevronDown, Download, FolderGit2, Pause, Play } from 'lucide-react'
 import { Link } from 'react-router'
 import { profile } from '../data/profile'
+import { socialProfiles } from '../data/socialProfiles'
 import { ExternalLink } from '../components/common/ExternalLink'
 import { HeroPortrait } from '../components/ui/HeroPortrait'
-
-const socialProfiles = [
-  { name: 'GitHub', href: profile.github, Icon: Github },
-  { name: 'Facebook', href: profile.facebook, Icon: Facebook },
-  { name: 'LinkedIn', href: profile.linkedin, Icon: Linkedin },
-]
 
 export function Hero() {
   const [titleIndex, setTitleIndex] = useState(0)
