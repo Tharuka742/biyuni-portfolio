@@ -181,6 +181,40 @@ a { color: inherit; text-decoration: none; }
 .button.secondary { color: var(--text); background: var(--panel-soft); }
 .mobile-toggle { display: none; }
 
+.ambient-bubbles {
+  position: absolute;
+  z-index: -1;
+  inset: 0;
+  overflow: hidden;
+  opacity: .72;
+  pointer-events: none;
+}
+.ambient-bubble {
+  position: absolute;
+  inset-block: 0;
+  width: calc(var(--bubble-size) * var(--bubble-scale, 1));
+  color: var(--cyan);
+  animation: ambient-bubble-rise linear infinite paused;
+}
+.ambient-bubble:nth-child(even) { color: var(--accent); }
+.ambient-bubbles[data-running="true"] .ambient-bubble { animation-play-state: running; }
+.ambient-bubble::after {
+  position: absolute;
+  inset: auto 0 0;
+  aspect-ratio: 1;
+  border: 1px solid color-mix(in srgb, currentColor 34%, transparent);
+  border-radius: 50%;
+  background: radial-gradient(circle at 30% 25%, color-mix(in srgb, currentColor 20%, transparent), transparent 62%);
+  box-shadow: inset 0 0 10px color-mix(in srgb, currentColor 13%, transparent),
+    0 0 15px color-mix(in srgb, currentColor 10%, transparent);
+  content: "";
+}
+@keyframes ambient-bubble-rise {
+  from { opacity: 0; transform: translate3d(0, 0, 0); }
+  15%, 72% { opacity: 1; }
+  to { opacity: 0; transform: translate3d(var(--bubble-drift), -100%, 0); }
+}
+
 .hero {
   position: relative;
   isolation: isolate;
@@ -667,11 +701,15 @@ a { color: inherit; text-decoration: none; }
 .form-status:not(:empty) { margin-top: .75rem; }
 
 .site-footer {
+  position: relative;
+  isolation: isolate;
   background:
     radial-gradient(ellipse at 58% 10%, color-mix(in srgb, var(--accent) 12%, transparent), transparent 66%),
     radial-gradient(ellipse at 95% 80%, var(--hero-cyan), transparent 60%),
     var(--panel-soft);
 }
+.site-footer .ambient-bubbles { --bubble-scale: .76; }
+.site-footer .ambient-bubble:nth-child(n + 6) { display: none; }
 .footer-main {
   display: grid;
   grid-template-columns: minmax(0, 1.2fr) minmax(0, 1.12fr) minmax(0, .82fr);
@@ -808,6 +846,7 @@ a { color: inherit; text-decoration: none; }
 }
 
 @media (max-width: 740px) {
+  .ambient-bubble:nth-child(n + 6) { display: none; }
   :root { --header-height: 62px; }
   .shell { width: calc(100% - 36px); }
   .hero-shell { min-height: calc(100svh - var(--header-height)); }
@@ -840,6 +879,7 @@ a { color: inherit; text-decoration: none; }
 }
 
 @media (prefers-reduced-motion: reduce) {
+  .ambient-bubbles { display: none; }
   *, *::before, *::after { scroll-behavior: auto !important; animation-duration: 0s !important; transition-duration: 0s !important; }
 }
 
