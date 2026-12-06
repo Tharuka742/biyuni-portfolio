@@ -6,6 +6,7 @@ import { Link } from 'react-router'
 import { profile } from '../data/profile'
 import { socialProfiles } from '../data/socialProfiles'
 import { ExternalLink } from '../components/common/ExternalLink'
+import { AmbientBubbles } from '../components/ui/AmbientBubbles'
 import { HeroPortrait } from '../components/ui/HeroPortrait'
 
 export function Hero() {
@@ -23,6 +24,7 @@ export function Hero() {
   return (
     <section id="home" className="hero" aria-labelledby="hero-title">
       <div className="hero-grid" aria-hidden="true" />
+      <AmbientBubbles paused={paused} />
       <div className="shell hero-shell">
         <div className="hero-content">
           <div className="hero-copy">
