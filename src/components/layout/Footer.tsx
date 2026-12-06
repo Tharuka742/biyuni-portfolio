@@ -4,10 +4,12 @@ import { profile } from '../../data/profile'
 import { socialProfiles } from '../../data/socialProfiles'
 import { footerNavigation } from '../../utils/navigation'
 import { ExternalLink } from '../common/ExternalLink'
+import { AmbientBubbles } from '../ui/AmbientBubbles'
 
 export function Footer() {
   return (
     <footer className="site-footer">
+      <AmbientBubbles />
       <div className="shell">
         <div className="footer-main">
           <div className="footer-identity">
