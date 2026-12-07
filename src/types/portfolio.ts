@@ -64,6 +64,8 @@ export interface ExperienceEntry {
   type: 'Internship' | 'Employment' | 'Freelance' | 'Teaching' | 'Academic project' | 'Volunteer'
   period?: string
   description: string
+  skills?: string[]
+  objectives?: string[]
   link?: string
 }
 
