@@ -8,7 +8,7 @@ export function Experience() {
   if (!experience.length) return null
 
   return (
-    <Section id="experience" eyebrow="Experience" title="Professional and academic work">
+    <Section id="experience" eyebrow="Experience" title="Professional experience">
       <ol className="timeline">{experience.map((entry) => (
         <li className="timeline-item" key={`${entry.role}-${entry.organization}`}>
           <span className="timeline-marker"><BriefcaseBusiness size={17} aria-hidden="true" /></span>
