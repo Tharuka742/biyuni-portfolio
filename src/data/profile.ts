@@ -76,7 +76,6 @@ export const education: EducationEntry[] = [
   {
     institute: 'Sri Lanka Institute of Information Technology (SLIIT)',
     programme: 'Undergraduate studies',
-    activities: ['IT2010 Mobile Application Development', 'Programming Application Frameworks'],
     // specialization: 'Add your verified specialization',
     // period: 'Add your academic period',
     // researchInterests: ['Add a verified research interest'],

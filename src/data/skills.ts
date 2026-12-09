@@ -33,8 +33,4 @@ export const skills: SkillGroup[] = [
     technologies: ['Git', 'GitHub', 'Gradle'],
     evidence: `${repository}/HabitMind_Wellness_App`,
   },
-  {
-    title: 'Currently learning',
-    technologies: ['Scalable MERN architecture', 'Applied AI', '3D for the web'],
-  },
 ]
