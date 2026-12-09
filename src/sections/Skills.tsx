@@ -1,4 +1,4 @@
-import { Atom, Braces, CodeXml, Database, GitBranch, Layers3, Monitor, Server, Smartphone, Sparkles } from 'lucide-react'
+import { Atom, Braces, CodeXml, Database, GitBranch, Layers3, Monitor, Server, Smartphone } from 'lucide-react'
 import { Section } from '../components/common/Section'
 import { ExternalLink } from '../components/common/ExternalLink'
 import { skills } from '../data/skills'
@@ -11,7 +11,6 @@ const marks: Record<string, string> = {
 }
 
 export function Skills() {
-  const learning = skills.filter((group) => !group.evidence)
   const established = skills.filter((group) => group.evidence)
 
   return (
@@ -35,12 +34,6 @@ export function Skills() {
           )
         })}
       </div>
-      {learning.map((group) => (
-        <article className="panel learning-card" key={group.title}>
-          <h3><Sparkles size={19} aria-hidden="true" /> {group.title}</h3>
-          <ul className="tag-list">{group.technologies.map((item) => <li className="tag" key={item}>{item}</li>)}</ul>
-        </article>
-      ))}
     </Section>
   )
 }
