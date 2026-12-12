@@ -5,7 +5,7 @@ export type ProjectCategory =
   | 'Management Systems'
   | 'UI/UX Design'
 
-export type ProjectVisual = 'cinnamon' | 'habit' | 'stock' | 'task' | 'waste'
+export type ProjectVisual = 'cinnamon' | 'habit' | 'fitpulse' | 'stock' | 'task' | 'waste'
 
 export interface ProjectImage {
   src: string
