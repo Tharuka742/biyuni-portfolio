@@ -551,6 +551,7 @@ a { color: inherit; text-decoration: none; }
 }
 .art-cinnamon { --art-deep: #20172b; --art-light: #ffd0a7; }
 .art-habit { --art-deep: #0d2829; --art-light: #93f0cd; }
+.art-fitpulse { --art-deep: #11283a; --art-light: #8be8ef; }
 .art-stock { --art-deep: #102440; --art-light: #8cd2ff; }
 .art-waste { --art-deep: #122e23; --art-light: #c6ed9b; }
 .project-art::before {

@@ -1,10 +1,11 @@
-import { Boxes, ClipboardCheck, HeartPulse, Leaf, Workflow } from 'lucide-react'
+import { Boxes, ClipboardCheck, HeartPulse, Leaf, Stethoscope, Workflow } from 'lucide-react'
 import { useState } from 'react'
 import type { Project } from '../../types/portfolio'
 
 const design = {
   cinnamon: { Icon: Workflow, label: 'Cinna Ceylon project illustration' },
   habit: { Icon: HeartPulse, label: 'HabitMind project illustration' },
+  fitpulse: { Icon: Stethoscope, label: 'FitPulse project illustration' },
   stock: { Icon: Boxes, label: 'SmartStock project illustration' },
   task: { Icon: ClipboardCheck, label: 'Task Manager Agent project illustration' },
   waste: { Icon: Leaf, label: 'ZeroWaste design illustration' },
