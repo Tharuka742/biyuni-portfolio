@@ -77,7 +77,13 @@ export const projects: Project[] = [
     process: 'I focused on clear navigation and feedback so advisors could review exercise videos, preview formatted guidance, and manage recommendations for warm-ups, cooldowns, precautions, health considerations, and warning signs.',
     repository: `${repository}/FitPulse-Healthcare-Advisor-Portal`,
     language: 'Dart',
-    images: [],
+    images: [{
+      src: '/images/projects/fitpulse-overview.png',
+      alt: 'FitPulse overview poster showing the mobile app splash, onboarding, sign-in, healthcare advisor dashboard, and safety guidance screens.',
+      caption: 'FitPulse app and Healthcare Advisor Portal overview',
+      width: 1672,
+      height: 941,
+    }],
     visual: 'fitpulse',
   },
   {
